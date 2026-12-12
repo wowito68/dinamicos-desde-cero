@@ -1,0 +1,18 @@
+title: Sistemas Dinámicos Computacionales desde Cero
+description: Cómo cambian las cosas en el tiempo, paso a paso, de los puntos fijos al caos, con simulaciones en código.
+theme: just-the-docs
+url: https://wowito68.github.io
+baseurl: /dinamicos-desde-cero
+lang: es
+search_enabled: true
+color_scheme: light
+aux_links:
+  Portafolio de Guillermo: https://wowito68.github.io/
+  Neurocomputación desde Cero: https://wowito68.github.io/neuro-desde-cero/
+  Topología Computacional desde Cero: https://wowito68.github.io/topologia-desde-cero/
+  Visión desde Cero: https://wowito68.github.io/vision-desde-cero/
+  Repositorio: https://github.com/wowito68/dinamicos-desde-cero
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
