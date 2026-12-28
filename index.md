@@ -24,6 +24,6 @@ Un curso abierto de sistemas dinámicos con una meta concreta: entender cómo ca
 
 **Primera clase:** 01 Dinámica en una dimensión → 01 Flujos en la recta.
 
-**Estado:** curso en construcción. Ya está disponible el módulo 01 completo (cuatro clases). Publicaremos cada unidad cuando sus explicaciones, ejercicios y código estén revisados.
+**Estado:** curso en construcción. Ya están disponibles los módulos 01 y 02 completos, con cuatro clases cada uno. Publicaremos cada unidad cuando sus explicaciones, ejercicios y código estén revisados.
 
 [Comenzar por una dimensión]({{ "/una-dimension/" | relative_url }})
